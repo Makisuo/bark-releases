@@ -6,7 +6,8 @@ from the Chrome Web Store. It can import your spaces, tabs and sign-ins from Arc
 tool and MCP server, `bark`, that lets AI agents browse in tabs of their own while you watch.
 
 This repository holds Bark's releases: the installers, the files Bark updates itself from, and the place to
-report bugs and ask for features. Bark's source code is not public.
+report bugs and ask for features. Bark's source code is at
+[github.com/Makisuo/bark](https://github.com/Makisuo/bark), under the MIT License.
 
 Website: [barkbrowser.com](https://barkbrowser.com)
 
@@ -49,7 +50,7 @@ file.
 
 ## System requirements
 
-- **macOS** 12 (Monterey) or later, on Apple Silicon or Intel.
+- **macOS** 13 (Ventura) or later, on Apple Silicon or Intel.
 - **Windows** 10 or 11, 64-bit (x64).
 - **Linux:** a 64-bit (x64 or ARM64) distribution from the last few years, such as Ubuntu 22.04, Debian 12
   or Fedora 39, or newer, with a graphical desktop (X11 or Wayland).
@@ -99,9 +100,13 @@ wrong. Search the open issues first: someone may have reported it already, and a
 Bark can send anonymous usage data: which features are used, how the browser is set up at launch (counts of
 tabs, profiles and extensions, never which), and its own errors, with every path, address and name scrubbed
 from them before they leave. It never sends the pages you visit, what you type or anything that identifies
-you; each install is known only by a random id. Bark asks before it shares any, on its first launch, and Settings ▸ Privacy ▸ Share anonymous usage turns it off.
+you; each install is known only by a random id. Bark asks before it shares any, on its first launch, and
+Settings ▸ Privacy ▸ Share anonymous usage turns it off. With sharing off, Bark still sends one anonymous
+daily count under a fresh random id made for that event alone, so nothing ties one day to the next (setting
+`BARK_TELEMETRY=0` turns even that off).
 [barkbrowser.com/privacy](https://barkbrowser.com/privacy) says exactly what is sent, where to, and why.
 
 ## Licenses
 
-Bark includes Chromium, Electron and other open-source software, whose licenses come with the app.
+Bark is open source under the [MIT License](LICENSE.md). It includes Chromium, Electron and other
+open-source software, whose licenses come with the app.
